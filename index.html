@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eye colour builder</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Eye colour builder</h1>
+    <p class="lede">Choose the alleles at six DNA variants and see the eye they give.</p>
+  </header>
+
+  <main>
+    <section class="col" aria-labelledby="h-eye">
+      <h2 id="h-eye">The eye</h2>
+      <div class="eye-card" id="eye"></div>
+      <p class="drawn" id="drawn" aria-live="polite"></p>
+
+      <div class="odds" aria-labelledby="h-odds">
+        <h3 id="h-odds">The odds for this genotype</h3>
+        <div class="odds-bar" id="odds-bar" aria-hidden="true"></div>
+        <ul class="odds-list" id="odds-list"></ul>
+      </div>
+
+      <button type="button" class="again" id="again">Another person with this genotype</button>
+      <p class="note">This button stands for chance and for the genes the model leaves out.</p>
+      <details class="why">
+        <summary>Why?</summary>
+        <div id="why"></div>
+      </details>
+
+      <h3>Ten people with this genotype</h3>
+      <div class="crowd" id="crowd"></div>
+    </section>
+
+    <section class="col" aria-labelledby="h-geno">
+      <h2 id="h-geno">The genotype</h2>
+      <p class="hint">Click an allele, or use the arrow keys, to change it. The <span class="i-mark" aria-hidden="true">i</span> button explains its gene in the panel.</p>
+      <div id="genotype"></div>
+    </section>
+
+    <section class="col" aria-labelledby="h-about">
+      <h2 id="h-about">About</h2>
+      <div class="panel" id="panel" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>Sources</h2>
+    <ul>
+      <li>The model: Walsh S. et al. 2011, <a href="https://www.sciencedirect.com/science/article/abs/pii/S1872497310000323">IrisPlex: a sensitive DNA tool for accurate prediction of blue and brown eye colour in the absence of ancestry information</a>. Forensic Science International: Genetics.</li>
+      <li>Accuracy in Slovenians: Kastelic V. et al. 2013, <a href="https://doi.org/10.3325/cmj.2013.54.381">Croatian Medical Journal</a>. In Poles: Pośpiech E. et al. 2016, <a href="https://doi.org/10.1007/s00414-016-1388-2">International Journal of Legal Medicine</a>.</li>
+      <li>61 regions, 53% of variation: Simcoe M. et al. 2021, <a href="https://doi.org/10.1126/sciadv.abd1239">Science Advances</a>.</li>
+      <li>Allele shares in 757 Danes, Swedes and Italians: Meyer O. S. et al. 2021, <a href="https://doi.org/10.3390/genes12060821">Genes</a>.</li>
+      <li>Brown eyes with G/G: Meyer O. S. et al. 2020, <a href="https://doi.org/10.1371/journal.pone.0239131">PLoS ONE</a>. Blue eyes with A: Salvo N. M. et al. 2023, <a href="https://doi.org/10.3390/genes14030698">Genes</a>.</li>
+      <li>The genes: Brancato D. et al. 2023, <a href="https://doi.org/10.3390/genes14081604">Genes</a>.</li>
+    </ul>
+    <p>Inspired by the <a href="https://jblanca.net/cat_coat/builder/">cat coat builder</a>.</p>
+  </footer>
+
+  <script src="js/irisplex.js"></script>
+  <script src="js/model.js"></script>
+  <script src="js/iris.js"></script>
+  <script src="js/texts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

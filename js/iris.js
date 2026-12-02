@@ -76,7 +76,7 @@
 
   let uid = 0;
 
-  // Returns the SVG for one eye. `fibres` sets the detail: about 220 for a big eye, 90 for a small one.
+  // Returns the SVG for one eye. `fibres` and `steps` set the detail: 220 and 7 for a big eye, 90 and 5 for a small one.
   function eyeSVG(t, opts = {}) {
     const fibres = opts.fibres || 220;
     const id = "eye" + uid++;
@@ -104,7 +104,7 @@
     // The iris: a base disc, then radial fibres, then crypts, all cut to the iris circle.
     parts.push(`<g clip-path="url(#${id}-iris)">`);
     parts.push(`<circle cx="${cx}" cy="${cy}" r="${R}" fill="${hex(colourAt(t, 0.6, 0))}"/>`);
-    const steps = 7;
+    const steps = opts.steps || 7;
     const width = ((2 * Math.PI * R) / fibres) * 1.9;
     for (let i = 0; i < fibres; i++) {
       const base = (i / fibres) * 2 * Math.PI + (rand() - 0.5) * 0.03;

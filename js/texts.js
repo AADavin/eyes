@@ -10,7 +10,7 @@ window.TEXTS = {
     "So the page gives odds, and the button draws a person from those odds.",
 
   model:
-    "Forensic geneticists use IrisPlex, from Walsh and colleagues in 2011. It is a multinomial logistic regression fitted on 3,804 Dutch people. It gives three probabilities: blue, intermediate and brown.\n\n" +
+    "Forensic geneticists use IrisPlex, from Walsh and colleagues in 2011. It is a multinomial logistic regression, first fitted on 3,804 Dutch people. It gives three probabilities: blue, intermediate and brown. The odds on this page follow the model as the HIrisPlex-S web tool runs it today, refitted on a larger database.\n\n" +
     "It predicts blue and brown well. Among 105 Slovenians, it correctly identified 44 of 47 blue eyes, but called none of 27 intermediate eyes intermediate. It was built on Europeans. G at rs12913832 occurs almost only in people of European descent, so elsewhere nearly everyone gets brown.\n\n" +
     "The model gives categories. The drawing chooses shade and texture at random within each category.",
 
